@@ -1,4 +1,4 @@
-# DCS-Radio-Menu-Editor
+# DCS-Radio-Menu-Builder
 
 Create Radio Menus for your DCS missions without having to code in Lua or to get into complicated triggers in the Mission Editor.
 
