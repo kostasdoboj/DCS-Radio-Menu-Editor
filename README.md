@@ -6,7 +6,7 @@ This program was initially created for the members of Lock-On Greece, hence the 
 
 **Need help?** https://discord.gg/e9fzMe9erA
 
-![image](https://github.com/user-attachments/assets/dee87984-99f2-4368-8034-0762433da162)
+<img width="1422" height="1292" alt="image" src="https://github.com/user-attachments/assets/3cb5d83d-2f1b-42a8-bc6b-d5f3c599c74e" />
 
 **Menu Builder**
 
