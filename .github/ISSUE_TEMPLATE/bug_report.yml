@@ -1,0 +1,27 @@
+name: Bug report
+description: Something doesn't work the way it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DCS Radio Menu Builder version
+      placeholder: e.g. v3.0
+  - type: textarea
+    id: lua
+    attributes:
+      label: Exported Lua
+      description: If the menu is wrong or fails in the game, paste the Lua here.
+      render: lua
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or error messages
+      description: Drag a screenshot in here, and copy any error from the app or dcs.log.
