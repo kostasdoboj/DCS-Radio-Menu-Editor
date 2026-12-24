@@ -72,3 +72,31 @@ Export the Lua and load it in your mission with a DO SCRIPT or DO SCRIPT FILE tr
 <img width="1422" height="1292" alt="image" src="https://github.com/user-attachments/assets/3cb5d83d-2f1b-42a8-bc6b-d5f3c599c74e" />
 
 <img width="1427" height="1295" alt="image" src="https://github.com/user-attachments/assets/cdf5ae32-611b-4bec-8625-3d2629ac6109" />
+
+
+## Build it yourself
+
+You need Python 3 on Windows, with `DCS_Radio_Menu_Builder_3.py` and `logo.png` in the same folder:
+
+```
+pip install PyQt5==5.15.11 PyQt5-sip==12.17.0 pyinstaller
+pyinstaller --onefile --windowed --add-data "logo.png;." DCS_Radio_Menu_Builder_3.py
+```
+
+The exe appears in the `dist` folder. The releases are built with [auto-py-to-exe](https://pypi.org/project/auto-py-to-exe/), which runs PyInstaller for you.
+
+## Contributing
+
+Bug reports and ideas are welcome in [Issues](../../issues). See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+Copyright (C) 2024-2026 kostasdoboj (=GR= Jackal)
+
+DCS Radio Menu Builder is free software under the [GNU General Public License v3.0](LICENSE). It comes with no warranty.
+
+The Lua you export is yours to use in any mission. The app's license places no conditions on it.
+
+The exe also contains PyQt5, Qt, Python and other software, each under its own license. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+This project is not affiliated with or endorsed by Eagle Dynamics. DCS World is a trademark of Eagle Dynamics SA.
