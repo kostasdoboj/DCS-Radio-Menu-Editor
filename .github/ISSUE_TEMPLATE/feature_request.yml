@@ -1,0 +1,16 @@
+name: Feature request
+description: An idea to make the menu builder more useful
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe the feature and the menu or mission you'd use it for.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Mockups, or examples from other tools.
