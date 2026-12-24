@@ -8,6 +8,7 @@ DCS Radio Menu Builder is a desktop app for DCS World mission makers. You design
 <p align="center">
   <a href="https://modhangar.com/mods/dcs-radio-menu-builder/"><img src="https://modhangar.com/insignia/modhangar-en.png" alt="DCS Radio Menu Builder on Modhangar" /></a>
 </p>
+
 **Features**
 
 **Visual menu editor**
